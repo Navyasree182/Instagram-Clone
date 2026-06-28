@@ -1,0 +1,207 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Social Login UI Clone</title>
+
+<style>
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:Arial, Helvetica, sans-serif;
+}
+
+body{
+    background:#111;
+    color:white;
+}
+
+.container{
+    display:flex;
+    height:100vh;
+}
+
+/* LEFT */
+
+.left{
+    width:50%;
+    background:#0d1016;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+}
+
+.left-content{
+    text-align:center;
+}
+
+.left h1{
+    font-size:55px;
+    font-weight:300;
+    line-height:75px;
+}
+
+.gradient{
+    background:linear-gradient(90deg,#ff512f,#dd2476,#9b5de5);
+    -webkit-background-clip:text;
+    -webkit-text-fill-color:transparent;
+}
+
+
+/* RIGHT */
+
+.right{
+    width:50%;
+    background:#1f1f23;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+}
+
+.login-box{
+    width:420px;
+}
+
+.login-box h2{
+    margin-bottom:35px;
+    font-weight:500;
+}
+
+input{
+    width:100%;
+    padding:18px;
+    margin-bottom:18px;
+    border-radius:12px;
+    border:1px solid #555;
+    background:#25252b;
+    color:white;
+    font-size:16px;
+}
+
+input:focus{
+    outline:none;
+    border-color:#0a84ff;
+}
+
+button{
+    width:100%;
+    padding:17px;
+    border:none;
+    border-radius:30px;
+    font-size:18px;
+    cursor:pointer;
+}
+
+.login{
+    background:#005edb;
+    color:white;
+    margin-bottom:30px;
+}
+
+.link{
+    text-align:center;
+    margin:25px 0;
+    color:white;
+}
+
+.fb{
+    background:transparent;
+    border:1px solid #555;
+    color:white;
+    margin-bottom:20px;
+}
+
+.create{
+    background:transparent;
+    border:1px solid #2d8cff;
+    color:#2d8cff;
+}
+
+.meta{
+    text-align:center;
+    margin-top:40px;
+    color:#bdbdbd;
+}
+
+@media(max-width:900px){
+
+.container{
+    flex-direction:column;
+}
+
+.left,.right{
+    width:100%;
+}
+
+.left{
+    display:none;
+}
+
+.right{
+    height:100vh;
+}
+
+.login-box{
+    width:90%;
+}
+
+}
+
+</style>
+
+</head>
+<body>
+
+<div class="container">
+
+    <div class="left">
+
+        <div class="left-content">
+
+            <div class="logo"></div>
+
+            <h1>
+                See everyday moments from
+                <br><br>
+                your <span class="gradient">close friends.</span>
+            </h1>
+
+            <div class="mock-phone">
+                Illustration Placeholder
+            </div>
+
+        </div>
+
+    </div>
+
+    <div class="right">
+
+        <div class="login-box">
+
+            <h2>Log in</h2>
+
+            <input type="text" placeholder="Mobile number, username or email">
+
+            <input type="password" placeholder="Password">
+
+            <button class="login">Log In</button>
+
+            <div class="link">Forgot password?</div>
+
+            <button class="fb">Log in with Facebook</button>
+
+            <button class="create">Create new account</button>
+
+            <div class="meta">Meta</div>
+
+        </div>
+
+    </div>
+
+</div>
+
+</body>
+</html>
